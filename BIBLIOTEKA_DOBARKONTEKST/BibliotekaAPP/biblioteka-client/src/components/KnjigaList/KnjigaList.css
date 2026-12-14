@@ -1,0 +1,10 @@
+.knjige-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+  width: 100%;
+  justify-items: center;   
+  overflow-x: hidden;     
+}

@@ -1,0 +1,225 @@
+.clancard-container {
+  width: 100%;
+  max-width: 900px;
+  border: 3px solid #5c3a3a;
+  border-radius: 10px;
+  padding: 15px;
+  color: #5c3a3a;
+}
+
+.clancard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: -10px;
+}
+
+.clancard-actions button {
+  background: #5c3a3a;
+  color: white;
+  border: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+  margin-left: 6px;
+  cursor: pointer;
+}
+
+.clancard-actions .cancel {
+  background: #8b2e2e;
+}
+
+.clancard-fields .field {
+  display: flex;
+  margin-bottom: 8px;
+  outline: none;
+}
+
+.clancard-fields label {
+  min-width: 180px;
+  font-weight: bold;
+}
+
+.readonly-text {
+  font-size: 15px;
+}
+
+.clancard-error {
+  margin-top: 10px;
+  color: red;
+}
+
+.clancard-fields input,
+.clancard-fields select {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-family: inherit;
+  font-size: 15px;
+  color: inherit;
+}
+
+.clancard-fields input:read-write,
+.clancard-fields select:read-write {
+  border-bottom: 1px solid #5c3a3a;
+}
+
+.clanarina-edit {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.readonly-with-button {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.renew-btn {
+  background: #5c3a3a;
+  color: white;
+  border: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  margin-left: 15px;
+}
+
+.renew-btn:hover {
+  background: #8b2e2e;
+}
+
+.clancard-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  font-size: 14px;
+  color: red;
+
+}
+
+.clancard-error-close {
+   background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: red;
+}
+
+.clancard-iznajmljivanja {
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #5c3a3a;
+
+}
+
+.clancard-iznajmljivanja h4 {
+  margin-bottom: 8px;
+  margin-top: 2px;
+}
+
+.clancard-iznajmljivanja ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.iznajmljivanje-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.iznajmljivanje-row .datum {
+  min-width: 120px;
+}
+
+.iznajmljivanje-row .knjiga {
+  flex: 1;
+}
+
+.vraceno {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.iznajmljivanje-header {
+  display: flex;
+  font-weight: bold;
+  gap: 20px;
+  margin-bottom: 6px;
+  font-size:14px;
+  margin-top: 12px;
+}
+
+.iznajmljivanje-header .datum {
+  min-width: 190px;
+}
+
+.iznajmljivanje-header .knjiga {
+  flex: 1;
+  max-width: 380px;
+}
+
+.iznajmljivanje-header .vraceno {
+  width: 70px;
+}
+
+.iznajmljivanje-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.iznajmljivanje-row .datum {
+  min-width: 190px;
+}
+
+.iznajmljivanje-row .knjiga {
+  flex: 1;
+  max-width: 400px;
+}
+
+.iznajmljivanje-row .vraceno input {
+  margin: 0; 
+  transform: scale(0.9); 
+  cursor: default;
+
+}
+
+.iznajmljivanje-row .vraceno input {
+  -webkit-appearance: none; 
+  -moz-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border: 2px solid #5c3a3a;
+  border-radius: 4px;
+  position: relative;
+  cursor: default;
+  outline: none;
+  margin: 0;
+}
+
+.iznajmljivanje-row .vraceno input:checked {
+  background-color: #5c3a3a; 
+  border-color: #5c3a3a;
+}
+
+.iznajmljivanje-row .vraceno input:checked::after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 0px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}

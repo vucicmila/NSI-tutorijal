@@ -1,0 +1,88 @@
+.primerakcard-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  padding: 15px;
+  border: 3px solid #5c3a3a;
+  border-radius: 10px;
+
+  color: #5c3a3a;
+  width: 100%;
+  max-width: 700px;
+  box-sizing: border-box;
+}
+
+.primerakcard-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin-bottom: 5px;
+  margin-top: 0px;
+}
+
+.primerakcard-fields .field {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.primerakcard-fields label {
+  min-width: 150px;
+  font-weight: bold;
+}
+
+.primerakcard-divider {
+  margin: 10px 0;
+  border-top: 1px solid #5c3a3a;
+}
+
+.status {
+  font-weight: normal;
+}
+
+.primerakcard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.primerakcard-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.primerakcard-btn {
+  background: #5c3a3a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 8px;
+  cursor: pointer;
+}
+
+.primerakcard-btn.cancel {
+  background: #8b2e2e;
+}
+
+
+.status-dostupno { color: green; }
+.status-iznajmljeno { color: orange; }
+.status-restauracija { color: red; }
+.status-rezervisano { color: #6a1b9a; }
+
+.primerakcard-error {
+  margin-top: 8px;
+  color: red;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.primerakcard-error-close {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: red;
+}

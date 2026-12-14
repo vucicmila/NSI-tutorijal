@@ -1,0 +1,55 @@
+.bookinfo-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.bookinfo-modal {
+  background-color: #fff;
+  color: #5c3a3a;
+  padding: 25px 30px;
+  border-radius: 10px;
+  max-width: 600px;
+  width: 90%;
+  position: relative;
+  box-sizing: border-box;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.bookinfo-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: #5c3a3a;
+}
+
+.bookinfo-close:hover {
+  color: #4b2e2e;
+}
+
+.bookinfo-modal h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+}
+
+.bookinfo-modal p {
+  margin: 6px 0;
+  text-align: justify;
+}
+
+.bookinfo-modal span {
+  font-weight: bold;
+  text-align: justify;
+}

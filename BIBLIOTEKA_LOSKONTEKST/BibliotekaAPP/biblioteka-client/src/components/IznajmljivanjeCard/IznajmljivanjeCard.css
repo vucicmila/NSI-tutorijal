@@ -1,0 +1,97 @@
+.iznajmljivanjecard-container {
+  border: 3px solid #5c3a3a;
+  border-radius: 10px;
+  padding: 15px;
+  max-width: 700px;
+  width: 100%;
+}
+
+.iznajmljivanjecard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.iznajmljivanjecard-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.iznajmljivanjecard-actions button {
+  background: #5c3a3a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 8px;
+  cursor: pointer;
+}
+
+.iznajmljivanjecard-divider {
+  margin: 10px 0;
+  border-top: 1px solid #5c3a3a;
+}
+
+.iznajmljivanjecard-fields .field {
+  display: flex;
+
+  align-items: flex-start;
+  margin-bottom: 6px;
+  color:#5c3a3a;
+  min-width: 170px;
+}
+.iznajmljivanjecard-fields label{
+  display: flex;
+
+  margin-bottom: 6px;
+  color:#5c3a3a;
+  font-weight: bold;
+  min-width: 170px;
+}
+.inline-field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.iznajmljivanjecard-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: -20px;
+}
+.renew-btn {
+  background: #5c3a3a;
+  color: white;
+  border: none;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  margin-left: 15px;
+  align-items: flex-start;
+}
+
+.renew-btn:hover {
+  background: #8b2e2e;
+}
+
+.date-value {
+  display: inline-block;
+  min-width: 110px; 
+}
+
+.iznajmljivanjecard-error {
+  margin-top: 8px;
+  color: red;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.iznajmljivanjecard-error-close {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: red;
+}

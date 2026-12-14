@@ -1,0 +1,109 @@
+.zanrcard-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 15px 20px;
+  width: 100%;
+
+  border: 3px solid #5c3a3a;
+  border-radius: 10px;
+
+  background-color: transparent;
+  box-sizing: border-box;
+
+  color: #5c3a3a;
+}
+
+.zanrcard-naziv {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.zanrcard-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.zanrcard-btn {
+  background-color: #5c3a3a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.zanrcard-btn:hover {
+  background-color: #4b2e2e;
+}
+
+.zanrcard-btn.delete {
+  background-color: #8b2e2e;
+}
+
+.zanrcard-btn.delete:hover {
+  background-color: #6f2323;
+}
+
+.zanrcard-naziv {
+  font-size: 20px;
+  font-weight: bold;
+  color: #5c3a3a;
+
+  border: none;
+  background-color: transparent;
+  padding: 0;
+  margin: 0;
+  width: auto;
+  user-select: none;
+  cursor: default;
+  outline: none;
+}
+
+.zanrcard-naziv.editing {
+  border-bottom: 2px solid #5c3a3a;
+  outline: none;
+  padding: 2px 0;
+
+  pointer-events: auto; 
+  user-select: text;
+  cursor: text;
+}
+
+.zanrcard-error {
+  color: red;
+  text-align: center;      
+  margin-top: 8px;       
+  font-size: 14px;      
+}
+
+.zanrcard-error {
+  color: red;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.zanrcard-error-close {
+  background: none;
+  border: none;
+  color: red;
+  font-size: 18px;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+}
+
+.zanrcard-error-close:hover {
+  color: darkred;
+}
+

@@ -1,0 +1,96 @@
+.rezervacijacard-container {
+  border: 3px solid #5c3a3a;
+  border-radius: 10px;
+  padding: 15px;
+  max-width: 760px;
+  width: 100%;
+}
+
+.rezervacijacard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.rezervacija-status {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.82rem;
+  font-weight: bold;
+  color: #fff;
+}
+
+.rezervacija-status-NaCekanju {
+  background-color: #b8860b;
+}
+
+.rezervacija-status-SpremnaZaPreuzimanje {
+  background-color: #2e7d32;
+}
+
+.rezervacija-status-Realizovana {
+  background-color: #1565c0;
+}
+
+.rezervacija-status-Istekla {
+  background-color: #8b2e2e;
+}
+
+.rezervacijacard-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.rezervacijacard-actions button {
+  background: #5c3a3a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 9px;
+  cursor: pointer;
+}
+
+.rezervacijacard-actions button:hover {
+  background: #8b2e2e;
+}
+
+.rezervacijacard-actions button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.rezervacijacard-fields .field {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 6px;
+  color: #5c3a3a;
+}
+
+.rezervacijacard-fields label {
+  font-weight: bold;
+  min-width: 170px;
+}
+
+.rezervacijacard-divider {
+  margin: 10px 0;
+  border-top: 1px solid #5c3a3a;
+}
+
+.rezervacijacard-error {
+  margin-top: 8px;
+  color: red;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.rezervacijacard-error button {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: red;
+}

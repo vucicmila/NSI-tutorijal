@@ -1,0 +1,23 @@
+.main-content {
+  position: absolute;
+  top: var(--header-h);
+  bottom: var(--footer-h);
+  left: 0;
+  right: 0;
+
+  overflow-y: auto;
+  background-color: #fff;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.main-content.with-sidebar {
+  left: 220px;
+}
+.no-results {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 18px;
+  color: #5c3a3a; 
+}
+

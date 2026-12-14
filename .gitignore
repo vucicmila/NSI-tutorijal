@@ -1,0 +1,36 @@
+﻿# Node.js / React
+**/node_modules/
+**/dist/
+**/.vite/
+
+# .NET
+**/bin/
+**/obj/
+**/TestResults/
+**/.vs/
+*.user
+*.suo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak~
+
+# Local databases and database backups
+*.mdf
+*.ldf
+*.bak
+*.sqlite
+*.db
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pfx
+*.pem
+*.key
+
+# Operating system files
+.DS_Store
+Thumbs.db

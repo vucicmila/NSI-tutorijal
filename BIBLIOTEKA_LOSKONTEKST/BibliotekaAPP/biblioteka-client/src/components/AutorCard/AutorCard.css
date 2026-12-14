@@ -1,0 +1,205 @@
+.autorcard-container {
+  display: flex;
+  flex-direction: column;
+  padding: 15px 20px;
+  border: 3px solid #5c3a3a;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  background-color: transparent;
+  color: #5c3a3a;
+  box-sizing: border-box;
+  max-width: 900px;
+}
+
+.autorcard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.autorcard-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.autorcard-btn {
+  background-color: #5c3a3a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 10px;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.autorcard-btn:hover {
+  background-color: #4b2e2e;
+}
+
+.autorcard-btn.delete {
+  background-color: #8b2e2e;
+}
+
+.autorcard-btn.delete:hover {
+  background-color: #6f2323;
+}
+
+.autorcard-title {
+  font-size: 22px;
+  font-weight: bold;
+  color: #5c3a3a;
+  border: none;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  outline: none;
+  user-select: none;
+  cursor: default;
+  max-width: 100%;
+  overflow: hidden;       
+  text-overflow: ellipsis;  
+  white-space: nowrap;
+}
+
+.autorcard-title.editing {
+  display: inline-block;
+  border-bottom: 2px solid #5c3a3a;
+  user-select: text;
+  cursor: text;
+
+}
+
+.autorcard-details .field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+}
+
+.autorcard-details .field label {
+  min-width: 150px;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.autorcard-details input,
+.autorcard-details textarea,
+.autorcard-details .readonly-text {
+  border: none;
+  background: transparent;
+  color: #5c3a3a;
+  padding: 2px 0;
+  outline: none;
+  user-select: none;
+  cursor: default;
+  resize: none;
+  max-width: 100%;      
+  font-size: 15px;    
+  font-family: inherit;
+  line-height: 1.4;
+}
+
+.autorcard-details input:read-write,
+.autorcard-details textarea:read-write {
+  border-bottom: 1px solid #5c3a3a;
+  user-select: text;
+  cursor: text;
+}
+
+.readonly-text {
+  color: #5c3a3a;
+   display: block;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+
+  width: 100%;          
+  box-sizing: border-box; 
+  padding: 2px 0;       
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.autorcard-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  font-size: 14px;
+  color: red;
+}
+
+.autorcard-details textarea {
+  width: 100%;
+  box-sizing: border-box;
+
+  min-height: 24px;
+  overflow: hidden;    
+  resize: none;
+
+  border: none;
+  background: transparent;
+  padding: 0;
+
+  line-height: 1.5;
+  text-align: justify;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+.autorcard-details textarea:read-write {
+  border: 1px solid #5c3a3a;
+  padding: 6px;
+  border-radius: 5px;
+}
+
+.autorcard-details .field.biografija {
+  display: flex;        
+  flex-direction: row; 
+  align-items: flex-start; 
+  gap: 10px;          
+}
+
+.autorcard-details .field.biografija label {
+  min-width: 150px;    
+  font-weight: bold;
+}
+
+.autorcard-details .field.biografija .readonly-text {
+  flex: 1;             
+  white-space: pre-wrap; 
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+}
+
+.autorcard-details .field.biografija textarea {
+  flex: 1;            
+  width: auto;         
+  max-width: 100%;      
+  min-height: 24px;
+  box-sizing: border-box;
+  resize: none;
+  padding: 2px 4px;
+  line-height: 1.5;
+}
+
+.autorcard-details .field.biografija .readonly-text {
+  width: 100%;
+  box-sizing: border-box;
+  margin-right: 30px;
+  
+  overflow: hidden;     
+  resize: none;
+
+  border: none;
+  background: transparent;
+  padding: 0;
+
+  line-height: 1.5;
+  text-align: justify;
+  
+}

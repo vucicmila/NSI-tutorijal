@@ -1,0 +1,159 @@
+.proveraclana-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.proveraclana {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  min-width: 500px;
+  max-width: 600px;
+  max-height: 80vh;      
+  overflow-y: auto;  
+}
+
+.proveraclana-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  color: #5c3a3a;
+}
+
+.proveraclana-close {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #5c3a3a;
+}
+
+.proveraclana-close:hover {
+  color: #4b2e2e;
+}
+
+.proveraclana-form {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.proveraclana-form label {
+  font-weight: bold;
+  min-width: 130px;
+  color: #5c3a3a;
+  margin-right: 10px;
+}
+
+.proveraclana-form input {
+  flex: 1;
+  padding: 6px 8px;
+  font-size: 15px;
+  color: #5c3a3a;
+  max-width: 200px;
+  margin-bottom: 10px;
+  border: 2px solid #5c3a3a;
+  border-radius: 4px;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.proveraclana-form input:focus {
+  border-color: #5c3a3a;
+}
+
+.proveraclana-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.proveraclana-confirm {
+  background-color: #5c3a3a;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.proveraclana-confirm:hover {
+  background-color: #4b2e2e;
+}
+
+.proveraclana-confirm:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.proveraclana-error {
+  margin-top: 15px;
+  color: red;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.proveraclana-error button {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: red;
+}
+
+.proveraclana-iznajmljivanja {
+  margin-top: 15px;
+  border-top: 1px solid #5c3a3a;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  font-size: 14px;
+  max-height: 200px;
+  color:#5c3a3a;
+  overflow-y: auto; 
+}
+
+.proveraclana-iznajmljivanja .iznajmljivanje-header,
+.proveraclana-iznajmljivanja .iznajmljivanje-row {
+  display: flex;
+  gap: 15px;
+  margin-top: 0;
+}
+
+.iznajmljivanje-header span:nth-child(1),
+.iznajmljivanje-row span:nth-child(1) {
+  flex: 0 0 150px; 
+}
+
+.iznajmljivanje-header span:nth-child(2),
+.iznajmljivanje-row span:nth-child(2) {
+  flex: 0 0 130px; 
+}
+
+.iznajmljivanje-header span:nth-child(3),
+.iznajmljivanje-row span:nth-child(3) {
+  flex: 1; 
+}
+
+.proveraclana-divider {
+  margin: 20px 0 10px 0;
+}
+
+.proveraclana-iznajmljivanja {
+  margin-top: 10px;
+  padding-top: 10px;
+  font-size: 14px;
+}
+
+.proveraclana-iznajmljivanja .h4{
+    margin-top: -10px;
+}

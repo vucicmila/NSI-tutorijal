@@ -1,0 +1,174 @@
+.modal-actions-top {
+  display: flex;
+  gap: 8px;
+}
+
+.modal-actions-top button {
+  background: #5c3a3a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 8px;
+  cursor: pointer;
+}
+
+.modal-actions-top button:hover {
+  background: #8b2e2e;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.react-time-picker {
+  width: 100%;
+}
+
+.react-time-picker__inputGroup {
+  align-items: center;
+}
+
+.react-time-picker__inputGroup__input {
+  width: 60px !important;
+  min-width: 60px !important;
+  text-align: center !important;
+}
+
+.react-time-picker__inputGroup__divider {
+  font-size: 16px;
+  margin: 0 6px;
+}
+
+.react-time-picker__wrapper:focus-within {
+  border-color: #5c3a3a;
+  outline: none;
+}
+
+.modal-form label{
+    margin-top: 6px;
+}
+.checkbox-row input{
+    transform: scale(1.2);
+}
+
+
+.react-time-picker {
+  width: 100%;
+  background: white;
+  border-radius: 4px;
+}
+
+.react-time-picker__inputGroup {
+  min-width: 80px; 
+  padding: 0 5px !important;
+  display: flex !important;
+  align-items: center;
+}
+
+.react-time-picker__inputGroup__input {
+  min-width: 1.5em !important; 
+  flex-grow: 1;
+}
+
+.react-time-picker__inputGroup__input::-webkit-outer-spin-button,
+.react-time-picker__inputGroup__input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.react-time-picker__wrapper {
+  border: 1px solid #ccc !important; 
+  border-radius: 4px;
+  padding: 2px 5px;
+  background: white;
+  display: flex !important;
+  align-items: center;
+}
+
+.react-time-picker__inputGroup__input {
+  min-width: 25px !important; 
+  border: none !important;
+  outline: none !important;
+  padding: 0 !important;
+  text-align: left !important; 
+}
+
+.react-time-picker__inputGroup__divider {
+  padding: 0 2px;
+}
+
+.custom-time-picker .react-time-picker__inputGroup__input::-webkit-outer-spin-button,
+.custom-time-picker .react-time-picker__inputGroup__input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.custom-time-picker .react-time-picker__wrapper {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 5px;
+  background: white;
+}
+
+.custom-time-picker .react-time-picker__inputGroup {
+  display: flex !important;
+  align-items: center;
+  min-width: 80px;
+}
+
+.custom-time-picker .react-time-picker__inputGroup__input {
+  width: 2.5ch !important; 
+  text-align: center;
+  border: none !important;
+  outline: none !important;
+}
+
+
+.vreme-select-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+}
+
+.vreme-select {
+  flex: 1; 
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  background-color: white;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+  max-width: 60px;
+}
+
+.vreme-select:focus {
+  border-color: #5c3a3a;
+}
+
+.vreme-separator {
+  font-weight: bold;
+  font-size: 18px;
+  color: #5c3a3a;
+}
+
+.modal-error {
+  margin-top: 10px;
+  color: red;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.modal-error-close {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: red;
+  line-height: 1;
+}

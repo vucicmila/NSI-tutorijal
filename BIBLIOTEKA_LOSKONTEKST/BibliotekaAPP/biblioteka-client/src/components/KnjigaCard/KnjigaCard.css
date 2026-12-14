@@ -1,0 +1,256 @@
+.knjigacard-container {
+  display: flex;
+  flex-direction: column; 
+  gap: 6px;
+  padding: 15px;
+  border: 3px solid #5c3a3a;
+  border-radius: 10px;
+  color: #5c3a3a;
+  width: 100%;
+  max-width: 950px;  
+  box-sizing: border-box;
+}
+
+.knjigacard-image {
+  width: 140px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.knjigacard-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.knjigacard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.knjigacard-title {
+  font-size: 22px;
+  font-weight: bold;
+  border: none;
+  background: transparent;
+  outline: none;
+  cursor: default;
+  margin-bottom: 20px;
+  width: 500px;
+  color:#5c3a3a;
+}
+
+.knjigacard-title.editing {
+  border-bottom: 2px solid #5c3a3a;
+  cursor: text;
+}
+
+.knjigacard-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.knjigacard-btn {
+  background: #5c3a3a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 8px;
+  cursor: pointer;
+}
+
+.knjigacard-btn.cancel {
+  background: #8b2e2e;
+}
+
+.knjigacard-fields .field {
+  display: flex;
+  gap: 0px;
+  margin-bottom: 6px;
+}
+
+.knjigacard-fields label {
+  min-width: 160px;
+  font-weight: bold;
+
+}
+
+.knjigacard-fields input,
+.readonly-text {
+  border: none;
+  background: transparent;
+  outline: none;
+  font-family: inherit;
+  font-size: 15px;
+}
+
+.knjigacard-fields input:read-write {
+  color: #5c3a3a; 
+  border-bottom: 1px solid #5c3a3a;
+}
+
+.knjigacard-error {
+  margin-top: 8px;
+  color: red;
+  font-size: 14px;
+}
+
+.knjigacard-top {
+  display: flex;
+  gap: 20px;
+}
+
+.knjigacard-opis {
+  margin-top: 15px;
+  display: flex;
+  gap: 0px;
+  align-items: flex-start;
+}
+
+.knjigacard-opis label {
+  min-width: 160px;
+  font-weight: bold;
+
+}
+
+.knjigacard-opis .readonly-text {
+  flex: 1;
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  line-height: 1.5;
+  text-align: justify;
+  margin-left:-90px;
+  width: 90%;
+}
+
+.knjigacard-opis textarea {
+  flex: 1;
+  width: 100%;  
+  box-sizing: border-box;
+
+  min-height: 24px;
+  overflow: hidden;    
+  resize: none;
+
+  border: none;
+  background: transparent;
+
+  line-height: 1.5;
+  font-family: inherit;
+  font-size: 15px;
+  text-align: justify;
+  margin-left: -90px;
+}
+
+.knjigacard-opis textarea:read-write {
+  border: 1px solid #5c3a3a;
+  border-radius: 5px;
+  padding: 6px;
+}
+
+.knjigacard-opis textarea:read-write {
+  border: 1px solid #5c3a3a;
+  color: #5c3a3a;     
+  border-radius: 5px;
+  padding: 6px;
+}
+.knjigacard-btn.cancel {
+  background-color: #8b2e2e;
+}
+
+.knjigacard-btn.cancel:hover {
+  background-color: #6f2323;
+}
+
+.knjigacard-error {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 8px;
+  font-size: 14px;
+  color: red;
+}
+
+.knjigacard-error-close {
+  background: transparent;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: red;
+}
+
+.knjigacard-image-wrapper {
+  position: relative;
+  width: 140px;
+}
+
+.image-edit-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: #4b2e2e;
+  color: white;
+  padding: 6px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.image-edit-btn:hover {
+  transform: scale(1.15);
+  background: #855454;
+}
+
+.knjigacard-primerci {
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid #5c3a3a;
+}
+
+.knjigacard-primerci h4 {
+  margin-bottom: 6px;
+}
+
+.knjigacard-primerci ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.knjigacard-primerci li {
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.status {
+  font-weight: bold;
+}
+
+.status-dostupno {
+  color: green;
+}
+
+.status-iznajmljeno {
+  color: orange;
+}
+
+.status-restauracija {
+  color: red;
+}
+
+.knjigacard-fields select {
+  border: none;
+  background: transparent;
+  font-family: inherit;
+  font-size: 15px;
+  color: #5c3a3a;
+  border-bottom: 1px solid #5c3a3a;
+}
+
+.knjigacard-fields select:focus {
+  outline: none;
+  border-bottom: 1px solid #5c3a3a;
+}

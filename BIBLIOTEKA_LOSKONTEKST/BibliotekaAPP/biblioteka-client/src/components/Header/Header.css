@@ -1,0 +1,57 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  min-height: 60px;
+  height: auto;
+  display: flex;
+  align-items: center;
+  padding: 5px 20px; 
+ 
+  background-color: #e3d4d4;
+
+  width: 100%;       
+  position: fixed;    
+  top: 0;             
+  left: 0;            
+  z-index: 1000;      
+}
+
+.login-btn {
+  padding: 8px 12px;
+  margin-left: auto;
+  margin-right: 40px;
+}
+.header-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+  margin-right: 40px;
+  color: #5c3a3a;
+}
+
+.user-icon {
+  font-size: 26px;
+}
+
+
+.user-name {
+  font-weight: bold;
+  color: #5c3a3a;
+}
+
+.logout-btn {
+  padding: 6px 12px;
+  border: none;
+  background-color: #5c3a3a;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #4b2e2e;
+}

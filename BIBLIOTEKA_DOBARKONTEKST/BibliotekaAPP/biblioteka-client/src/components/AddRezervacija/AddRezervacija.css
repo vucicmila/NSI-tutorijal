@@ -1,0 +1,128 @@
+.rezervacija-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2500;
+}
+
+.rezervacija-modal {
+  background-color: #fff;
+  color: #5c3a3a;
+  padding: 22px 26px;
+  border-radius: 10px;
+  max-width: 520px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+}
+
+.rezervacija-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.rezervacija-header h2 {
+  margin: 0;
+}
+
+.rezervacija-close {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: #5c3a3a;
+}
+
+.rezervacija-close:hover {
+  color: #4b2e2e;
+}
+
+.rezervacija-knjiga {
+  font-size: 1.05rem;
+  font-weight: bold;
+  margin: 4px 0 10px 0;
+}
+
+.rezervacija-napomena {
+  margin: 0 0 16px 0;
+  color: #6d4b4b;
+  font-size: 0.95rem;
+}
+
+.rezervacija-form {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  align-items: center;
+  gap: 12px;
+}
+
+.rezervacija-form label {
+  font-weight: bold;
+}
+
+.rezervacija-form input {
+  padding: 7px 9px;
+  font-size: 15px;
+  color: #5c3a3a;
+  border: 2px solid #5c3a3a;
+  border-radius: 5px;
+  outline: none;
+}
+
+.rezervacija-form input:focus {
+  border-color: #8b2e2e;
+}
+
+.rezervacija-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+.rezervacija-confirm {
+  background-color: #5c3a3a;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.rezervacija-confirm:hover {
+  background-color: #8b2e2e;
+}
+
+.rezervacija-confirm:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.rezervacija-error {
+  margin-top: 14px;
+  color: red;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.rezervacija-error button {
+  background: none;
+  border: none;
+  font-size: 18px;
+  cursor: pointer;
+  color: red;
+}
+
+.rezervacija-uspeh p {
+  margin: 8px 0;
+}

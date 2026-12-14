@@ -1,0 +1,273 @@
+
+
+
+
+
+-- ***********************************PODACI ZA LOGIN: JBR: 1001, LOZINKA: marko ***************************************************************************
+
+
+-- BAZA JE NAPRAVLJENA POMOĆU MIGRACIJE, FAJL SADRŽI SAMO TEST PODATKE!!!!! ********************************************************************************
+
+
+
+INSERT INTO Zanrovi (Naziv)
+VALUES 
+    ('Fantastika'),
+    ('Naučna fantastika'),
+    ('Drama'),
+    ('Komedija'),
+    ('Triler'),
+    ('Horor'),
+    ('Istorijski roman'),
+    ('Psihologija'),
+    ('Ljubavni roman');
+
+INSERT INTO Autori (ImePrezime, DatumRodjenja, DatumSmrti, DrzavaRodjenja, MestoRodjenja, Biografija)
+VALUES
+('Ivo Andrić', '1892-10-10', '1975-03-13', 'Bosna i Hercegovina', 'Travnik',
+ 'Ivo Andrić (1892–1975) bio je jedan od najznačajnijih pisaca srpske i svetske književnosti. Rođen je u Travniku, a detinjstvo je proveo u Višegradu, gradu koji je snažno uticao na njegovo književno stvaralaštvo i kasnije postao važan motiv u njegovim delima. Studirao je književnost i filozofiju u Krakovu, Beču i Gracu, gde je 1924. godine doktorirao radom iz oblasti istorije i kulture Bosne u doba osmanske vlasti. Andrić je radio kao diplomata Kraljevine Jugoslavije i boravio u više evropskih gradova, uključujući Rim, Bukurešt, Madrid i Berlin. Diplomatska karijera omogućila mu je da upozna različite kulture, što je dodatno obogatilo njegov književni izraz. Tokom Drugog svetskog rata povukao se iz javnog života i u tom periodu napisao svoja najpoznatija dela. Svetsku slavu stekao je romanima „Na Drini ćuprija“, „Travnička hronika“ i „Gospođica“, u kojima se bavio istorijom, sudbinom čoveka i složenim odnosima među narodima na Balkanu. Godine 1961. dobio je Nobelovu nagradu za književnost za celokupno stvaralaštvo. Umro je u Beogradu, gde je i sahranjen, a njegova dela i danas zauzimaju važno mesto u školskoj lektiri i svetskoj književnosti.'),
+
+('Meša Selimović', '1910-04-25', '1982-07-10', 'Bosna i Hercegovina', 'Tuzla',
+ 'Autor poznatih romana „Derviš i smrt“ i „Tvrđava“, jedan od najznačajnijih pisaca jugoslovenske književnosti.'),
+
+('Danilo Kiš', '1935-02-21', '1989-10-14', 'Srbija', 'Subotica',
+ 'Poznat po delima „Bašta, pepeo“, „Rani jadi“, „Peščanik“ i zbirci „Grobnica za Borisa Davidoviča“.'),
+
+('Jovan Jovanović Zmaj', '1833-11-23', '1904-05-31', 'Srbija', 'Novi Sad',
+ 'Jedan od najpoznatijih srpskih pesnika, posebno poznat po dečijoj poeziji.'),
+
+('Branko Radičević', '1824-03-27', '1853-06-30', 'Srbija', 'Slankamen',
+ 'Lirski pesnik romantizma, poznat po zbirkama „Pesme“ i po obnovi srpske poezije.')
+ 
+ 
+INSERT INTO Bibliotekari
+(JBR, ImePrezime, JMBG, DatumRodjenja, Pol, Grad, Adresa, DatumZaposljenja, TrenutnoZaposljen, Plata, Telefon, Email, Lozinka)
+VALUES
+(1001, 'Marko Marković', '0101990123456', '1980-03-15', 'M', 'Beograd', 'Stevana Sremca 1', '2010-01-10', 'Da', 80000, '0611234567', 'marko.markovic@gmail.com', 'fPuuLI0UC7HA7bJCGyyr+lkUXcwhzZ7kexnSAVZ/EFY='),
+(1002, 'Jelena Jovanović', '0202980765432', '1985-07-22', 'Ž', 'Beograd', 'Nikole Pašića 2', '2012-05-15', 'Da', 78000, '0629876543', 'jelena.jovanovic@gmail.com', '4rWeUfpaJaO7NfFZKAKGdIVEnCsHynL1iDOT6konOfc='),
+(1003, 'Petar Petrović', '1503970654321', '1975-12-10', 'M', 'Beograd', 'Nemanjina 3', '2008-09-20', 'Da', 82000, '0631234567', 'petar.petrovic@gmail.com', 'fNczKnfHiP74qN4ULvlI3FToQskGRbMWdfBQK5EIXSvhOkNLeKlt7nI2RAnDw7SY'),
+(1004, 'Ana Anić', '1010950432109', '1990-11-05', 'Ž', 'Beograd', 'Vardarska 4', '2015-02-28', 'Da', 87000, '0647654321', 'ana.anic@gmail.com', 'x0KLo+UO9TGaP5pnX52mUeagyLHHkcne6GpQ/M3JR6A=');
+
+
+INSERT INTO Clanovi 
+(BrojClanskeKarte, ImePrezime, Email, Telefon, Adresa, DatumUclanjenja, ClanarinaVaziDo, BesplatnaClanarina)
+VALUES
+(2001, 'Sofija Milošević', 'sofija.milosevic@gmail.com', '0623456789', 'Ulica 6, Beograd', '2023-06-01', '2026-06-01', 'Da'),
+(2002, 'Luka Stojanović', 'luka.stojanovic@gmail.com', '0623456790', 'Ulica 7, Novi Sad', '2023-07-10', '2026-07-10', 'Ne'),
+(2003, 'Maja Radić', 'maja.radic@gmail.com', '0623456791', 'Ulica 8, Niš', '2023-08-15', '2026-08-15', 'Da'),
+(2004, 'Filip Kostić', 'filip.kostic@gmail.com', '0623456792', 'Ulica 9, Kragujevac', '2023-09-05', '2026-09-05', 'Ne'),
+(2005, 'Teodora Vuković', 'teodora.vukovic@gmail.com', '0623456793', 'Ulica 10, Subotica', '2023-10-12', '2026-10-12', 'Da'),
+(2006, 'Marina Lukić', 'marina.lukic@gmail.com', '0653956700', 'Ulica 11, Beograd', '2025-10-18', '2026-10-18', 'Ne');
+
+INSERT INTO Knjige 
+(Naziv, ISBN, SlikaUrl, GodinaIzdavanja, Opis, BrojStrana, Jezik, Izdavac, ZanrID, AutorID)
+VALUES
+-- Ivo Andrić
+('Na Drini ćuprija', '9788617181035', '/images/knjige/9788617181035.jpg', 1945,
+ 'Roman o mostu na Drini i životu ljudi oko njega kroz vekove.',
+ 314, 'Srpski', 'Prosveta',
+ (SELECT ID FROM Zanrovi WHERE Naziv = 'Istorijski roman'),
+ (SELECT ID FROM Autori WHERE ImePrezime = 'Ivo Andrić')),
+
+('Travnička hronika', '9788617181042', '/images/knjige/9788617181042.jpg', 1945,
+ 'Roman o diplomatskom životu u Travniku za vreme Napoleonovih ratova.',
+ 352, 'Srpski', 'Prosveta',
+ (SELECT ID FROM Zanrovi WHERE Naziv = 'Drama'),
+ (SELECT ID FROM Autori WHERE ImePrezime = 'Ivo Andrić')),
+
+-- Meša Selimović
+('Derviš i smrt', '9788617181059', '/images/knjige/9788617181059.jpg', 1966,
+ 'Filozofski roman o moralnim dilemama, vlasti i čovekovoj unutrašnjoj borbi.',
+ 328, 'Srpski', 'BIGZ',
+ (SELECT ID FROM Zanrovi WHERE Naziv = 'Drama'),
+ (SELECT ID FROM Autori WHERE ImePrezime = 'Meša Selimović')),
+
+('Tvrđava', '9788617181066', '/images/knjige/9788617181066.jpg', 1970,
+ 'Roman o ljubavi, strahu i preživljavanju u nemilosrdnom svetu.',
+ 294, 'Srpski', 'BIGZ',
+ (SELECT ID FROM Zanrovi WHERE Naziv = 'Ljubavni roman'),
+ (SELECT ID FROM Autori WHERE ImePrezime = 'Meša Selimović')),
+
+-- Danilo Kiš
+('Bašta, pepeo', '9788617181073', '/images/knjige/9788617181073.jpg', 1965,
+ 'Autobiografski roman o detinjstvu i odrastanju.',
+ 212, 'Srpski', 'Nolit',
+ (SELECT ID FROM Zanrovi WHERE Naziv = 'Drama'),
+ (SELECT ID FROM Autori WHERE ImePrezime = 'Danilo Kiš')),
+
+('Grobnica za Borisa Davidoviča', '9788617181080', '/images/knjige/9788617181080.jpg', 1976,
+ 'Zbirka priča o totalitarizmu i političkim zločinima.',
+ 176, 'Srpski', 'Nolit',
+ (SELECT ID FROM Zanrovi WHERE Naziv = 'Psihologija'),
+ (SELECT ID FROM Autori WHERE ImePrezime = 'Danilo Kiš')),
+
+-- Jovan Jovanović Zmaj
+('Đulići', '9788617181097', '/images/knjige/9788617181097.jpg', 1864,
+ 'Zbirka ljubavne i porodične poezije.',
+ 120, 'Srpski', 'Matica srpska',
+ (SELECT ID FROM Zanrovi WHERE Naziv = 'Ljubavni roman'),
+ (SELECT ID FROM Autori WHERE ImePrezime = 'Jovan Jovanović Zmaj')),
+
+('Đulići uveoci', '9788617181103', '/images/knjige/9788617181103.jpg', 1882,
+ 'Pesme nastale nakon smrti pesnikove supruge i dece.',
+ 98, 'Srpski', 'Matica srpska',
+ (SELECT ID FROM Zanrovi WHERE Naziv = 'Drama'),
+ (SELECT ID FROM Autori WHERE ImePrezime = 'Jovan Jovanović Zmaj')),
+
+-- Branko Radičević
+('Pesme', '9788617181110', '/images/knjige/9788617181110.jpg', 1847,
+ 'Zbirka lirskih pesama srpskog romantizma.',
+ 156, 'Srpski', 'Matica srpska',
+ (SELECT ID FROM Zanrovi WHERE Naziv = 'Drama'),
+ (SELECT ID FROM Autori WHERE ImePrezime = 'Branko Radičević')),
+
+('Kad mlidijah umreti', '9788617181127', '/images/knjige/9788617181127.jpg', 1851,
+ 'Jedna od najpoznatijih pesama srpske književnosti.',
+ 64, 'Srpski', 'Matica srpska',
+ (SELECT ID FROM Zanrovi WHERE Naziv = 'Drama'),
+ (SELECT ID FROM Autori WHERE ImePrezime = 'Branko Radičević'));
+
+ 
+-- Primerci za "Na Drini ćuprija"
+INSERT INTO Primerci (InventarskiBroj, DatumNabavke, Status, KnjigaID)
+VALUES
+('1000', '2022-10-22', 0, (SELECT ID FROM Knjige WHERE ISBN='9788617181035')),
+('1001', '2023-02-19', 0, (SELECT ID FROM Knjige WHERE ISBN='9788617181035'));
+
+-- Primerci za "Travnička hronika"
+INSERT INTO Primerci (InventarskiBroj, DatumNabavke, Status, KnjigaID)
+VALUES
+('1002', '2023-01-10', 1, (SELECT ID FROM Knjige WHERE ISBN='9788617181042'));
+
+-- Primerci za "Derviš i smrt"
+INSERT INTO Primerci (InventarskiBroj, DatumNabavke, Status, KnjigaID)
+VALUES
+('1003', '2023-01-10', 0, (SELECT ID FROM Knjige WHERE ISBN='9788617181059')),
+('1004', '2023-03-06', 0, (SELECT ID FROM Knjige WHERE ISBN='9788617181059')); 
+
+-- Primerci za "Tvrđava"
+INSERT INTO Primerci (InventarskiBroj, DatumNabavke, Status, KnjigaID)
+VALUES
+('1005', '2023-04-01', 2, (SELECT ID FROM Knjige WHERE ISBN='9788617181066'));
+
+-- Primerci za "Bašta, pepeo"
+INSERT INTO Primerci (InventarskiBroj, DatumNabavke, Status, KnjigaID)
+VALUES
+('1006', '2023-05-10', 1, (SELECT ID FROM Knjige WHERE ISBN='9788617181073'));
+
+-- Primerci za "Grobnica za Borisa Davidoviča"
+INSERT INTO Primerci (InventarskiBroj, DatumNabavke, Status, KnjigaID)
+VALUES
+('1007', '2023-06-15', 2, (SELECT ID FROM Knjige WHERE ISBN='9788617181080'));
+
+-- Primerci za "Đulići"
+INSERT INTO Primerci (InventarskiBroj, DatumNabavke, Status, KnjigaID)
+VALUES
+('1008', '2023-07-01', 1, (SELECT ID FROM Knjige WHERE ISBN='9788617181097'));
+
+-- Primerci za "Đulići uveoci"
+INSERT INTO Primerci (InventarskiBroj, DatumNabavke, Status, KnjigaID)
+VALUES
+('1009', '2023-07-05', 1, (SELECT ID FROM Knjige WHERE ISBN='9788617181103'));
+
+-- Primerci za "Pesme"
+INSERT INTO Primerci (InventarskiBroj, DatumNabavke, Status, KnjigaID)
+VALUES
+('1010', '2023-08-01', 2, (SELECT ID FROM Knjige WHERE ISBN='9788617181110'));
+
+-- Primerci za "Kad mlidijah umreti"
+INSERT INTO Primerci (InventarskiBroj, DatumNabavke, Status, KnjigaID)
+VALUES
+('1011', '2023-08-15', 0, (SELECT ID FROM Knjige WHERE ISBN='9788617181127')),
+('1012', '2023-08-15', 0, (SELECT ID FROM Knjige WHERE ISBN='9788617181127')),
+('1013', '2023-08-15', 2, (SELECT ID FROM Knjige WHERE ISBN='9788617181127'));
+
+INSERT INTO Iznajmljivanja (DatumIznajmljivanja, DatumVracanja, RokZaVracanje, PrimerakID, ClanID)
+VALUES
+
+('2026-02-04 16:35', '2026-02-14 16:30', '2026-06-04 10:00', 7, 2),
+
+('2025-12-05 11:30', '2026-02-05 21:09', '2025-12-19 11:30', 2, 2),
+
+('2025-12-01 14:45', '2025-12-15 10:00', '2025-12-15 14:45', 1, 1),
+
+('2025-11-20 16:35', NULL, '2025-12-04 10:00', 3, 3),
+
+('2025-11-10 08:50', '2025-11-25 09:30', '2025-11-24 09:30', 4, 4),
+
+('2025-11-01 10:00', '2025-11-15 11:00', '2025-11-15 11:00', 6, 6),
+
+('2025-11-25 13:20', NULL, '2025-12-09 13:20', 7, 1),
+
+('2025-12-02 09:45', '2025-12-16 10:30', '2025-12-16 10:30', 8, 2),
+
+('2025-12-01 14:00', NULL, '2025-12-22 14:00', 9, 3),
+
+('2025-11-18 15:10', NULL, '2025-12-02 15:10', 10, 4),
+
+('2025-01-05 09:30', '2025-01-19 10:15', '2025-01-19 10:15', 1, 1),
+
+('2025-01-10 11:45', '2025-01-28 15:30', '2025-01-24 15:30', 2, 2),
+
+('2025-02-12 08:50', '2025-02-26 09:20', '2025-02-26 09:20', 3, 3),
+
+('2025-02-20 10:10', '2025-03-10 11:05', '2025-03-05 11:05', 4, 4),
+
+('2025-03-08 14:05', '2025-03-22 14:10', '2025-03-22 14:10', 5, 5),
+
+('2025-03-15 09:55', '2025-03-31 10:40', '2025-03-28 10:40', 6, 6),
+
+('2025-04-10 08:40', '2025-04-24 08:50', '2025-04-24 08:50', 7, 1),
+
+('2025-04-15 13:30', '2025-05-02 15:15', '2025-04-28 15:15', 8, 2),
+
+('2025-05-12 10:20', '2025-05-26 10:20', '2025-05-26 10:20', 9, 3),
+
+('2025-06-01 11:35', '2025-06-18 12:00', '2025-06-15 12:00', 10, 4),
+
+('2025-06-05 08:50', '2025-06-19 09:25', '2025-06-19 09:25', 11, 5),
+
+('2025-06-20 14:10', '2025-07-05 14:50', '2025-07-01 14:50', 12, 6),
+
+('2025-07-01 09:40', '2025-07-15 10:05', '2025-07-15 10:05', 13, 1),
+
+('2025-08-10 15:20', '2025-08-24 16:30', '2025-08-20 16:30', 14, 2),
+
+('2024-01-05 09:15', '2024-01-19 10:00', '2024-01-19 10:00', 1, 1),
+
+('2024-02-10 11:30', '2024-02-28 15:45', '2024-02-24 15:45', 2, 2),
+
+('2024-03-12 08:45', '2024-03-26 09:30', '2024-03-26 09:30', 3, 3),
+
+('2024-04-01 10:20', '2024-04-20 11:00', '2024-04-15 11:00', 4, 4),
+
+('2024-05-08 14:10', '2024-05-22 14:10', '2024-05-22 14:10', 5, 5),
+
+('2024-06-15 09:50', '2024-07-01 10:30', '2024-06-28 10:30', 6, 6),
+
+('2024-07-10 08:30', '2024-07-24 08:30', '2024-07-24 08:30', 7, 1),
+
+('2024-08-05 13:45', '2024-08-22 15:00', '2024-08-20 15:00', 8, 2),
+
+('2024-09-12 10:10', '2024-09-26 10:10', '2024-09-26 10:10', 9, 3),
+
+('2024-10-01 11:25', '2024-10-18 12:00', '2024-10-15 12:00', 10, 4),
+
+('2024-11-05 08:55', '2024-11-19 09:30', '2024-11-19 09:30', 11, 5),
+
+('2024-11-20 14:15', '2024-12-05 14:45', '2024-12-01 14:45', 12, 6),
+
+('2024-12-01 09:40', '2024-12-15 10:00', '2024-12-15 10:00', 13, 1),
+
+('2024-12-10 15:10', '2024-12-24 16:30', '2024-12-20 16:30', 14, 2);
+
+
+
+INSERT INTO BibliotekaInformacije (Naziv, Adresa, Telefon, Email, RadnoVreme, Opis, SlikaUrl)
+VALUES
+
+('Gradska biblioteka', 'Nemanjina 12, 11000 Beograd', '+381 11 123 456', 'kontakt@biblioteka.rs', 'Ponedeljak-Petak 08:00-17:00', 'Gradska biblioteka osnovana je sa ciljem da bude mesto znanja, kulture i susreta svih ljubitelja knjige. Još od svog osnivanja, biblioteka predstavlja važan deo lokalne zajednice, pružajući čitaocima pristup bogatom književnom fondu, raznovrsnim izdanjima i savremenim izvorima informacija. Tokom godina, biblioteka je rasla i razvijala se zajedno sa potrebama svojih korisnika. Danas raspolaže fondom koji obuhvata beletristiku, stručnu literaturu, dečije knjige, kao i materijale namenjene učenicima, studentima i istraživačima. Posebna pažnja posvećena je podsticanju kulture čitanja kod najmlađih, kroz radionice, promocije knjiga i edukativne programe. Pored tradicionalne uloge čuvanja knjiga, biblioteka se trudi da bude savremeni kulturni centar - mesto za učenje, razmenu ideja i kreativno provođenje slobodnog vremena. Ljubazno i stručno osoblje uvek je na raspolaganju korisnicima, spremno da pomogne u pronalaženju literature i informacija. Gradska biblioteka ostaje otvoren i pristupačan prostor za sve generacije, sa jasnom misijom da znanje učini dostupnim svima.', '/images/bibliotekainfo/pocetna.jpg');
+
+
+
+-- ***********************************PODACI ZA LOGIN: JBR: 1001, LOZINKA: marko ***************************************************************************

@@ -1,0 +1,41 @@
+.main-content {
+  position: absolute;
+  top: var(--header-h);
+  bottom: var(--footer-h);
+  left: 0;
+  right: 0;
+  padding: 20px;
+  overflow-y: auto;
+  background-color: #fff;
+  box-sizing: border-box;
+}
+
+.main-content.with-sidebar {
+  left: 220px;
+}
+
+.rezervacije-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+  color: #5c3a3a;
+}
+
+.rezervacije-toolbar h2 {
+  margin: 0;
+}
+
+.rezervacije-toolbar select {
+  padding: 7px 9px;
+  font-size: 15px;
+  color: #5c3a3a;
+  border: 2px solid #5c3a3a;
+  border-radius: 5px;
+  background-color: #fff;
+}
+
+.rezervacije-error {
+  color: red;
+}
